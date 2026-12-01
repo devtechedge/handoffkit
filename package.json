@@ -24,8 +24,8 @@
     "db:setup": "node --env-file=.env.local scripts/db-setup.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.56.0",
-    "@types/node": "^24.10.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^24.19.4",
     "typescript": "^5.9.3"
   }
 }
